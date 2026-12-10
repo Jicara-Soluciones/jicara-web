@@ -59,17 +59,6 @@ document.querySelectorAll('[data-carousel]').forEach(c => {
   track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
 });
 
-/* ---- Impacto: cost savings picker ---- */
-const cost = document.querySelector('[data-cost]');
-if (cost) {
-  const out = cost.querySelector('.pct span');
-  const btns = [...cost.querySelectorAll('.picker button')];
-  btns.forEach(b => b.addEventListener('click', () => {
-    btns.forEach(x => x.setAttribute('aria-pressed', x === b));
-    out.textContent = b.dataset.pct;
-  }));
-}
-
 /* ---- Productos: white / kraft size line-up ---- */
 const seg = document.querySelector('[data-finish]');
 if (seg) {
